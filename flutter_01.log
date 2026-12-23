@@ -1,0 +1,75 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run -d chrome
+
+## exception
+
+FileSystemException: FileSystemException: Exists failed, path = 'H:\Green-app-Graine\flutter_application_1\assets\images\' (OS Error: Nom de répertoire non valide, errno = 267)
+
+```
+#0      _Directory.existsSync (dart:io/directory_impl.dart:97:7)
+#1      ForwardingFileSystemEntity.existsSync (package:file/src/forwarding/forwarding_file_system_entity.dart:43:33)
+#2      ErrorHandlingDirectory.existsSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:773:22)
+#3      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1162:16)
+#4      ErrorHandlingDirectory.existsSync (package:flutter_tools/src/base/error_handling_io.dart:772:12)
+#5      ManifestAssetBundle._parseAssetsFromFolder (package:flutter_tools/src/asset.dart:1239:47)
+#6      ManifestAssetBundle._parseAssets (package:flutter_tools/src/asset.dart:1070:9)
+#7      ManifestAssetBundle.build (package:flutter_tools/src/asset.dart:375:54)
+<asynchronous suspension>
+#8      ResidentWebRunner._updateDevFS (package:flutter_tools/src/isolated/resident_web_runner.dart:767:26)
+<asynchronous suspension>
+#9      ResidentWebRunner.run.<anonymous closure> (package:flutter_tools/src/isolated/resident_web_runner.dart:317:41)
+<asynchronous suspension>
+#10     asyncGuard.<anonymous closure> (package:flutter_tools/src/base/async_guard.dart:108:24)
+<asynchronous suspension>
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.50.3, on Microsoft Windows [version 10.0.26300.9818], locale fr-FR)
+    [717ms]
+    [32m•[39m Flutter version 3.50.3 on channel stable at C:\flutter
+    [32m•[39m Upstream repository https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision 493b58a7f9 (12 days ago), 2026-12-10 11:52:49 -0800
+    [32m•[39m Engine revision 9512202666
+    [32m•[39m Dart version 3.14.3
+    [32m•[39m DevTools version 2.61.0
+    [32m•[39m Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop,
+      enable-android, enable-ios, cli-animations, enable-native-assets, enable-record-use,
+      enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging,
+      enable-uiscene-migration
+
+[32m[✓][39m Windows Version (Windows 11 or higher, 26H2, 2009) [2,8s]
+
+[32m[✓][39m Android toolchain - develop for Android devices (Android SDK version 36.1.0) [1 756ms]
+    [32m•[39m Android SDK at C:\Users\HILARY\AppData\Local\Android\sdk
+    [32m•[39m Emulator version 37.2.13.0 (build_id 16740729) (CL:N/A)
+    [32m•[39m Platform android-36, build-tools 36.1.0
+    [32m•[39m Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    [32m•[39m Java version OpenJDK Runtime Environment (build 25.0.4+-16339643-b508.27)
+    [32m•[39m All Android licenses accepted.
+
+[32m[✓][39m Chrome - develop for the web [33ms]
+    [32m•[39m Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[31m[✗][39m Visual Studio - develop Windows apps [30ms]
+    [31m✗[39m Visual Studio not installed; this is necessary to develop Windows apps.
+      Download at https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++" workload, including all of its default components
+
+[32m[✓][39m Connected device (3 available) [800ms]
+    [32m•[39m Windows (desktop) • windows • windows-x64    • Microsoft Windows [version 10.0.26300.9818]
+    [32m•[39m Chrome (web)      • chrome  • web-javascript • Google Chrome 158.0.8127.108
+    [32m•[39m Edge (web)        • edge    • web-javascript • Microsoft Edge 159.0.4402.72
+
+[32m[✓][39m Network resources [2,6s]
+    [32m•[39m All expected network resources are available.
+
+[33m![39m Doctor found issues in 1 category.
+```
